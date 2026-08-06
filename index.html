@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>采购数据查询</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body, html { height: 100%; margin: 0; }
+    .card { transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.6s ease; }
+    .card:hover { transform: scale(1.05); box-shadow: 0 12px 25px rgba(239, 68, 68, 0.4); }
+    @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+    .delay-0 { animation: fadeIn 0.6s forwards; animation-delay: 0.2s; transform: translateY(20px); opacity: 0; }
+    .delay-1 { animation: fadeIn 0.6s forwards; animation-delay: 0.5s; transform: translateY(20px); opacity: 0; }
+  </style>
+</head>
+
+<body class="flex flex-col h-screen bg-gray-50 font-sans">
+
+<main class="flex flex-1 overflow-hidden h-full">
+  <section class="flex-1 flex flex-col items-center justify-center overflow-auto py-10">
+
+    <div class="text-4xl font-bold text-red-600 mb-2">采购数据查询</div>
+    <div class="text-gray-400 text-sm mb-10">内部数据 · 保密</div>
+
+    <div class="flex flex-wrap justify-center gap-8">
+      <div class="card delay-0 bg-red-50 rounded-2xl shadow-lg p-8 w-64 flex flex-col items-center cursor-pointer"
+           onclick="window.location.href='kc/index.html'">
+        <div class="text-6xl mb-4">🗄️</div>
+        <div class="text-red-600 font-bold text-xl">库存查询</div>
+        <div class="text-gray-500 text-sm mt-2">物料库存 / 金额汇总</div>
+      </div>
+      <div class="card delay-1 bg-red-50 rounded-2xl shadow-lg p-8 w-64 flex flex-col items-center cursor-pointer"
+           onclick="window.location.href='tz/index.html'">
+        <div class="text-6xl mb-4">📋</div>
+        <div class="text-red-600 font-bold text-xl">台账查询</div>
+        <div class="text-gray-500 text-sm mt-2">采购合同 / 供应商</div>
+      </div>
+    </div>
+
+  </section>
+</main>
+
+<footer class="bg-white py-3">
+  <div class="text-center text-xs text-gray-500">
+    © 2025 采购部提供数据和技术支持 | ⚠️ 保密：内部数据严禁外传
+  </div>
+</footer>
+
+</body>
+</html>
